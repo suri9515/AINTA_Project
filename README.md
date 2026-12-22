@@ -2,6 +2,12 @@
 
 AINTA is an AI-based network monitoring system that detects anomalous traffic patterns using machine learning and visualizes threats through an interactive SOC-style dashboard.
 
+## How to review an alert
+
+Start with the event time and network flow. Compare the rule match with the anomaly score, then review the associated capture if available. An unusual flow can have a legitimate explanation. Record what the evidence supports and what still needs investigation.
+
+**Data retention:** [The launcher](run_system.py) calls `reset_outputs()` at startup. Back up previous logs, detection results and the alerts database before restarting. Keep captures and identifying network data private.
+
 ## Features
 
 • Packet capture using Scapy  
